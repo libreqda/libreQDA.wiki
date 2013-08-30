@@ -1,1 +1,1 @@
-Welcome to the libreQDA wiki!
+Enlace a la Wiki del proyecto: http://proyecto.data.cse.edu.uy/projects/libreqda/wiki
