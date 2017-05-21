@@ -2,7 +2,7 @@
 
 ## Virtual Environment
 
-For convenience it is recommended to use a [virtualenv] (https://pypi.python.org/pypi/virtualenv).
+For convenience it is recommended to use a [virtualenv](https://pypi.python.org/pypi/virtualenv).
 
 1. Install Virtualenv: (`sudo apt-get install python-virtualenv` in Debian / Ubuntu).
 2. Once installed, create a Virtualenv: `virtualenv libreqda`. As of now, LibreQDA use python 2.7. You may need to use `virtualenv --python=python2.7 libreqda`
@@ -36,8 +36,8 @@ Before you can start you need to install some dependencies.
 ## To update
 
 1. Backup your data! Data is deleted from the database when a `reset` is performed. It is possible to use
-[`Dumpdata`] (https://docs.djangoproject.com/en/dev/ref/django-admin/#dumpdata-appname-appname-appname-model) and 
-[`Loaddata`] (https://docs.djangoproject.com/en/dev/ref/django-admin/#loaddata-fixture-fixture) to easily export and import data.
+[`Dumpdata`](https://docs.djangoproject.com/en/dev/ref/django-admin/#dumpdata-appname-appname-appname-model) and 
+[`Loaddata`](https://docs.djangoproject.com/en/dev/ref/django-admin/#loaddata-fixture-fixture) to easily export and import data.
 2. To update LibreQDA you simply need to pull the repository with `git pull` and then update the database with` python manage.py reset libreqda`.
 3. It is also necessary to update dependencies with: `pip install -r requirements.txt`.
 
@@ -55,4 +55,4 @@ Adding support for other types of files is relatively simple. There are two file
 
 ## ALL
 
-Currently to determine the file type, LibreQDA is based on the extension. File type identification should be done using [`python-magic`] (https://github.com/ahupp/python-magic).
+Currently to determine the file type, LibreQDA is based on the extension. File type identification should be done using [`python-magic`](https://github.com/ahupp/python-magic).
